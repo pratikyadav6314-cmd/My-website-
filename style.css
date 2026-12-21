@@ -1,0 +1,20 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #6c47ff;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #6c47ff;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 20px;
+}
